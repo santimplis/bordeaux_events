@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secretos (nunca subir tokens)
+.env
+*.env
+
+# Editor / sistema
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
